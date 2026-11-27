@@ -52,7 +52,7 @@ def generate_wnm(topic: str = None, msg_id: str = None, msg_dt: datetime = None,
         'identifier': msg_id or str(uuid.uuid4()),
         'pubtime': msg_dt,  #
         # 'geometry': [33.8, -11.8, 123],
-        # 'metadata_id': 'mock/metadata/identifier',
+        'metadata_id': 'urn:wmo:md:int-wmo-wis-test:123',
         # 'wigos_station_identifier': '0-20000-12345',
         # 'operation': 'create'
     }
